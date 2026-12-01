@@ -167,7 +167,8 @@
       {
         "codigo": "IGS22",
         "nombre": "ANÁLISIS Y ESPECIFICACIÓN DE REQUISITOS",
-        "estado": "Matriculada",
+        "estado": "Aprobada",
+        "nota": 50,
         "requisitos": ["IGS16", "IGS17"]
       }
     ]
@@ -294,7 +295,8 @@
       {
         "codigo": "IGS38",
         "nombre": "ELECTIVA I",
-        "estado": "Matriculada",
+        "estado": "Aprobada",
+        "nota": 50,
         "requisitos": []
       },
       {
