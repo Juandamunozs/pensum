@@ -207,7 +207,7 @@
       {
         "codigo": "IGS27",
         "nombre": "MODELADO Y ANÁLISIS DE SOFTWARE",
-        "estado": "Pendiente",
+        "estado": "Matriculada",
         "requisitos": ["IGS22"]
       }
     ]
@@ -332,7 +332,7 @@
       {
         "codigo": "IGS43",
         "nombre": "ELECTIVA II",
-        "estado": "Pendiente",
+        "estado": "Matriculada",
         "requisitos": []
       },
       {
@@ -375,19 +375,19 @@
       {
         "codigo": "IGS49",
         "nombre": "BUENAS PRÁCTICAS PROFESIONALES EN INGENIERÍA",
-        "estado": "Pendiente",
+        "estado": "Matriculada",
         "requisitos": ["IGS39"]
       },
       {
         "codigo": "IGS50",
         "nombre": "SEGURIDAD DE SOFTWARE",
-        "estado": "Pendiente",
+        "estado": "Matriculada",
         "requisitos": ["IGS37", "IGS47"]
       },
       {
         "codigo": "IGS51",
         "nombre": "GESTIÓN DE PROYECTOS DE INGENIERÍA",
-        "estado": "Pendiente",
+        "estado": "Matriculada",
         "requisitos": ["IGS39"]
       }
     ]

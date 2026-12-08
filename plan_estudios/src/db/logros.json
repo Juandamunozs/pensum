@@ -1,0 +1,44 @@
+﻿{
+  "perfil": {
+    "nombre": "Juan David Muñoz Sotelo",
+    "universidad": "Universidad Santiago de Cali",
+    "frase": "Bienvenido a mi ruta academica"
+  },
+  "icfes": {
+    "tecnologia": {
+      "prueba": "Saber TyT",
+      "presentado": true,
+      "fecha": "2024-09-29",
+      "nivel": "Tecnólogo",
+      "observacion": "Certificado"
+    },
+    "ingenieria": {
+      "prueba": "Saber Pro",
+      "presentado": false,
+      "fecha": null,
+      "puntaje": null,
+      "nivel": null,
+      "observacion": ""
+    }
+  },
+  "grado": {
+    "tecnologia": {
+      "modalidad": "Monografía",
+      "titulo": "LA IMPLEMENTACIÓN DE LOS CHATBOTS CONVERSACIONALES INTELIGENTES EN EMPRESAS EN COLOMBIA EN EL ÁREA DE SERVICIO AL CLIENTE",
+      "estado": "Aprobada",
+      "director": "M.S Claudia Lorena Diaz Cardozo",
+      "fecha_inicio": "2024-02-02",
+      "fecha_fin": "2025-05-05",
+      "enlace": ""
+  },
+    "ingenieria": {
+      "modalidad": "Diplomado",
+      "titulo": "",
+      "estado": "Por definir",
+      "director": "",
+      "fecha_inicio": null,
+      "fecha_fin": null,
+      "enlace": ""
+    }
+  }
+}
